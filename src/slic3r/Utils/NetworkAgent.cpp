@@ -28,10 +28,10 @@ static HMODULE source_module = NULL;
 static HMODULE load_library_utf8(const std::string &path)
 {
     const std::wstring wide_path = boost::nowide::widen(path);
-    HMODULE module = ::LoadLibraryW(wide_path.c_str());
+    HMODULE module = ::LoadLibraryExW(wide_path.c_str(), nullptr, LOAD_LIBRARY_SEARCH_DLL_LOAD_DIR | LOAD_LIBRARY_SEARCH_DEFAULT_DIRS);
     if (!module) {
         const DWORD error = ::GetLastError();
-        BOOST_LOG_TRIVIAL(warning) << "LoadLibraryW failed for " << PathSanitizer::sanitize(path) << ", error = " << error;
+        BOOST_LOG_TRIVIAL(warning) << "LoadLibraryExW failed for " << PathSanitizer::sanitize(path) << ", error = " << error;
     }
     return module;
 }

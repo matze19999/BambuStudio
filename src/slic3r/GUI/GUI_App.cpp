@@ -4115,8 +4115,12 @@ __retry:
                     m_networking_need_update = true;
                 }
             }
-            else
+            else {
                 create_network_agent = true;
+#if defined(_M_ARM64EC)
+                app_config->set_str("app", "installed_networking", "1");
+#endif
+            }
         } else {
             if (try_backup) {
                 int result = Slic3r::NetworkAgent::unload_network_module();
