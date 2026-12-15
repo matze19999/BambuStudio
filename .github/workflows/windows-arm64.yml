@@ -1,0 +1,14 @@
+name: Windows ARM64
+on:
+  workflow_dispatch:
+  push:
+    branches: [windows-arm64]
+permissions:
+  contents: read
+jobs:
+  arm64:
+    uses: ./.github/workflows/build_check_cache.yml
+    with:
+      os: windows-11-arm
+      arch: arm64
+      build-deps-only: false
