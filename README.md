@@ -1,5 +1,19 @@
 ![image](https://user-images.githubusercontent.com/106916061/179006347-497d24c0-9bd6-45b7-8c49-d5cc8ecfe5d7.png)
 # BambuStudio
+
+## Windows 11 ARM64 downloads
+
+Unofficial Bambu Studio 02.09.02.62 builds for Windows on Arm, including Snapdragon PCs.
+
+| Build | Download | Network plug-in |
+| --- | --- | --- |
+| Native Windows ARM64 | [Portable ZIP release](https://github.com/matze19999/BambuStudio/releases/tag/v02.09.02.62-windows-arm64) | Unavailable. The vendor plug-in contains x64 DLLs. |
+| Windows ARM64EC | [Setup release](https://github.com/matze19999/BambuStudio/releases/tag/v02.09.02.62-windows-arm64ec) | Setup installs the vendor plug-in. Direct print submission from this unsigned fork can return error -26. |
+
+[All fork releases and checksums](https://github.com/matze19999/BambuStudio/releases)
+
+## About Bambu Studio
+
 Bambu Studio is a cutting-edge, feature-rich slicing software.  
 It contains project-based workflows, systematically optimized slicing algorithms, and an easy-to-use graphic interface, bringing users an incredibly smooth printing experience.
 
